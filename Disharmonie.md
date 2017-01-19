@@ -1,0 +1,6 @@
+#God Class
+ATFD > FEW
+
+WMC > VERY HIGH
+
+TCC < 1/3
